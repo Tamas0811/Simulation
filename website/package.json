@@ -1,0 +1,7 @@
+{
+  "name": "ai-interview-simulator-website",
+  "private": true,
+  "type": "module",
+  "description": "Website version of the AI Job Interview Simulator (Gemini API via a Vercel serverless function).",
+  "engines": { "node": ">=18" }
+}

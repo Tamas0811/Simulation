@@ -25,6 +25,17 @@ Say "skip" to pass on a question or "stop" to end early.
 
 Several course concepts appear in the design. The skill is procedural memory, loaded through progressive disclosure. The knowledge files are semantic memory and grounding, much like RAG. Saved transcripts act as episodic memory: each new interview re-tests a gap from earlier ones.
 
+## Website version
+
+The `website/` folder holds the simpler website version: the interviewer asks one question, waits for the answer, asks a second, harder question, waits again, and then gives feedback.
+
+| File | Role |
+| --- | --- |
+| `website/index.html` | The page: shows the interview, keeps the questions and answers, and lets you download the transcript. |
+| `website/api/interview.js` | Serverless function that calls the Gemini API (`gemini-3.8-flash`). The API key stays on the server. The code, not the model, decides the step (question 1, question 2, feedback), so the model can never ask extra questions or give feedback early. |
+
+It is deployed on Vercel with **Root Directory** set to `website` and the environment variable `GEMINI_API_KEY`. `GEMINI_MODEL` is optional and overrides the default model.
+
 ## Sources
 
 The video transcripts are automatic YouTube captions of the videos listed in `Knowledge/INDEX.md`: Andrej Karpathy's *Deep Dive into LLMs like ChatGPT* and 24 videos from IBM Technology. They are included only as the knowledge base for this non-commercial course project. All rights belong to their creators, and each file links to the original video. The Anthropic Academy course text is © 2026 Anthropic, licensed CC BY-NC-SA 4.0.
