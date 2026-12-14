@@ -75,7 +75,9 @@ Use exactly this structure in Markdown:
 - <what the candidate said → what is correct> (or "None.")
 
 ### What to review
-- <video or course title from the list above> – <what to focus on>
+- <exact video or course title from the list above> – <what to focus on>
+
+Rules for "What to review": recommend only the source video(s) for the two topics that were actually asked, using the exact titles from the course list, and only topics that the list says that video covers. Never attribute a topic to a video that does not cover it, and never add techniques that are not in the course list. If both answers were correct, name the source video for each question as a short refresher.
 
 ### Tip for the oral exam
 <one concrete tip>`,
